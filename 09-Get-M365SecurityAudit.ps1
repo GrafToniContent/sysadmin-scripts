@@ -27,11 +27,11 @@
 
 .NOTES
     Modules: Microsoft.Graph (Authentication, Identity.SignIns, Identity.DirectoryManagement,
-             Identity.Governance, Users, Reports, Security), ExchangeOnlineManagement (for -IncludeExchange)
+             Identity.Governance, Groups, Users, Reports, Security), ExchangeOnlineManagement (for -IncludeExchange)
     Some checks need Entra ID P1/P2 (Conditional Access, sign-in activity, registration details).
     These are reported as INFO if the license is missing.
 #>
-#Requires -Modules Microsoft.Graph.Authentication, Microsoft.Graph.Identity.SignIns, Microsoft.Graph.Identity.DirectoryManagement, Microsoft.Graph.Identity.Governance, Microsoft.Graph.Users, Microsoft.Graph.Reports, Microsoft.Graph.Security
+#Requires -Modules Microsoft.Graph.Authentication, Microsoft.Graph.Identity.SignIns, Microsoft.Graph.Identity.DirectoryManagement, Microsoft.Graph.Identity.Governance, Microsoft.Graph.Groups, Microsoft.Graph.Users, Microsoft.Graph.Reports, Microsoft.Graph.Security
 [Diagnostics.CodeAnalysis.SuppressMessageAttribute('PSReviewUnusedParameter', '', Justification = 'Parameters are used inside functions / script blocks (analyzer false positive).')]
 [CmdletBinding()]
 param(
